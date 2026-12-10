@@ -6,3 +6,5 @@ dependency-reduced-pom.xml
 .settings/
 .classpath
 .project
+/.zcode/
+/pumpkin/
